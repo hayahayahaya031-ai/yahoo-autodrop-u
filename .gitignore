@@ -1,0 +1,74 @@
+# ==========================================
+#  Node / React (Vite) フロントエンド
+# ==========================================
+node_modules/
+dist/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 環境ファイル（APIキーなど）
+.env
+.env.*
+!.env.example
+
+# OS 生成ファイル
+.DS_Store
+Thumbs.db
+
+# ==========================================
+#  Python / FastAPI バックエンド
+# ==========================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 仮想環境
+venv/
+.env/
+
+# Pipenv
+Pipfile.lock
+
+# Poetry
+poetry.lock
+
+# ==========================================
+#  Backend secrets（絶対公開禁止）
+# ==========================================
+*.pem
+*.key
+*.p12
+*.der
+*_service_account.json
+service-account.json
+credentials.json
+
+# Chrome / Selenium プロファイル
+selenium_profile/
+chrome-profile/
+ChromeUserData/
+User Data/
+userdata/
+.profile/
+
+# ==========================================
+#  AutoDrop backend data
+# （本来git管理すべきでないユーザーデータ）
+# ==========================================
+yahoo_autodrop_backend/data/*.yml
+!yahoo_autodrop_backend/data/example.yml
+
+# ログ出力
+logs/
+*.log
+
+# ==========================================
+#  VSCode
+# ==========================================
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
